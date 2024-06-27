@@ -29,7 +29,7 @@ New content includes new libraries and layers including gpio, nodered and mqtt.
 
 Yocto Repository will be hosted at [final-project-assignment](https://github.com/aahmed7/final-project-assignment-aahmed7)
 
-Smart-home code will be hosted in in a repository at [final-project-assignment](https://github.com/aahmed7/final-project-assignment-aahmed7)
+Smart-home code will be hosted in in a repository at [smart-home-demo](https://github.com/aahmed7/Smart-home-demo)
 
 # Schedule Page
 
