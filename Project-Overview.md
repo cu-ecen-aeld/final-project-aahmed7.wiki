@@ -26,13 +26,11 @@ We previously discussed how to set up a Yocto layer, installing Yocto packages, 
 New content includes new libraries and layers including gpio, nodered and mqtt.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at [final-project-assignment](https://github.com/aahmed7/final-project-assignment-aahmed7)
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Smart-home code will be hosted in in a repository at [final-project-assignment](https://github.com/aahmed7/final-project-assignment-aahmed7)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+[Schedule](https://github.com/users/aahmed7/projects/3/views/1?groupedBy%5BcolumnId%5D=117690621)
