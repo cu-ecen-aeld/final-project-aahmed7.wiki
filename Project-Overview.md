@@ -25,6 +25,10 @@ We previously discussed how to set up a Yocto layer, installing Yocto packages, 
 
 New content includes new libraries and layers including gpio, nodered and mqtt.
 
+## Shared Material
+
+N/A
+
 # Source Code Organization
 
 Yocto Repository will be hosted at [final-project-assignment](https://github.com/aahmed7/final-project-assignment-aahmed7)
